@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-19T16:22:51",
-  "generated_label": "19 Nov 2026 at 16:22",
+  "generated_at": "2026-12-01T14:31:28",
+  "generated_label": "01 Dec 2026 at 14:31",
   "filter": {
     "pipeline": "10",
     "stages": [
@@ -34,8 +34,8 @@
     {
       "deal_id": "1950",
       "title": "Diazville Primary School (Thinkspace)",
-      "stage": "Active – Sponsored",
-      "stage_id": "72",
+      "stage": "Approved – Onboarding",
+      "stage_id": "68",
       "value_zar": 12000,
       "account_id": "1611",
       "account_name": "DIAZVILLE PRIMARY SCHOOL"
@@ -43,20 +43,20 @@
     {
       "deal_id": "824",
       "title": "Early Learning Centre",
-      "stage": "Renewal Review",
-      "stage_id": "71",
-      "value_zar": 4750,
+      "stage": "Active – Sponsored",
+      "stage_id": "72",
+      "value_zar": 12000,
       "account_id": "9927",
       "account_name": "Early Learning Centre"
     },
     {
-      "deal_id": "1413",
-      "title": "Harriston School (Primary)",
-      "stage": "Renewal Review",
-      "stage_id": "71",
-      "value_zar": 8050,
-      "account_id": "9627",
-      "account_name": "Harriston School (Primary)"
+      "deal_id": "1932",
+      "title": "Felicitas School",
+      "stage": "Approved – Onboarding",
+      "stage_id": "68",
+      "value_zar": 12000,
+      "account_id": null,
+      "account_name": null
     },
     {
       "deal_id": "1412",
@@ -106,8 +106,8 @@
     {
       "deal_id": "1930",
       "title": "Linksfield Primary School",
-      "stage": "Active – Sponsored",
-      "stage_id": "72",
+      "stage": "Approved – Onboarding",
+      "stage_id": "68",
       "value_zar": 12000,
       "account_id": "11156",
       "account_name": "LINKSFIELD PRIMARY SCHOOL - SA"
@@ -115,17 +115,26 @@
     {
       "deal_id": "1931",
       "title": "Neuro-Matics",
-      "stage": "Active – Sponsored",
-      "stage_id": "72",
+      "stage": "Approved – Onboarding",
+      "stage_id": "68",
       "value_zar": 12000,
       "account_id": "11765",
       "account_name": "Neuro-Matics"
     },
     {
+      "deal_id": "1951",
+      "title": "Range High School",
+      "stage": "Approved – Onboarding",
+      "stage_id": "68",
+      "value_zar": 12000,
+      "account_id": null,
+      "account_name": null
+    },
+    {
       "deal_id": "1949",
       "title": "Saldanha Primary School (Thinkspace)",
-      "stage": "Active – Sponsored",
-      "stage_id": "72",
+      "stage": "Approved – Onboarding",
+      "stage_id": "68",
       "value_zar": 12000,
       "account_id": "10400",
       "account_name": "SALDANHA LAERSKOOL"
@@ -133,20 +142,11 @@
     {
       "deal_id": "1939",
       "title": "Sekampaneng Primary School",
-      "stage": "Active – Sponsored",
-      "stage_id": "72",
+      "stage": "Approved – Onboarding",
+      "stage_id": "68",
       "value_zar": 12000,
       "account_id": null,
       "account_name": null
-    },
-    {
-      "deal_id": "1616",
-      "title": "Sun Valley Primary School",
-      "stage": "Renewal Review",
-      "stage_id": "71",
-      "value_zar": 8050,
-      "account_id": "427",
-      "account_name": "SUN VALLEY PRIMARY SCHOOL"
     },
     {
       "deal_id": "1790",
@@ -160,8 +160,8 @@
     {
       "deal_id": "1775",
       "title": "York High George",
-      "stage": "Active – Sponsored",
-      "stage_id": "72",
+      "stage": "Approved – Onboarding",
+      "stage_id": "68",
       "value_zar": 12000,
       "account_id": "11615",
       "account_name": "York High George"

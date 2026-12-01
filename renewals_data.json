@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-19T16:22:51",
-  "generated_label": "19 Nov 2026 at 16:22",
+  "generated_at": "2026-12-01T14:31:28",
+  "generated_label": "01 Dec 2026 at 14:31",
   "filter": {
     "pipeline": "6",
     "stage": "70 (Renewed) only, invoice Paid or Sponsored",
@@ -139,9 +139,9 @@
     "total_value_zar": 357280,
     "confirmed_count": 8,
     "confirmed_value_zar": 80200,
-    "due_count": 18,
-    "churned_count": 12,
-    "churned_value_zar": 113050,
+    "due_count": 17,
+    "churned_count": 13,
+    "churned_value_zar": 121100,
     "renewal_rate_pct": 21.1,
     "renewal_rate_value_pct": 22.4
   },
@@ -152,8 +152,8 @@
       "currency": "zar",
       "note": "Renewal not yet confirmed (cycle approaching, or invoiced but unpaid) -- these schools are still active paying customers."
     },
-    "count": 18,
-    "total_value_zar": 164030,
+    "count": 17,
+    "total_value_zar": 155980,
     "schools": [
       {
         "deal_id": "1586",
@@ -271,21 +271,6 @@
         "access_end_date": "2026-12-31",
         "next_cycle_deal": "1895",
         "invoice_no": "INV-0351",
-        "invoice_due_date": "2026-11-11",
-        "invoice_status": "Invoiced",
-        "renewed_on": "2026-10-12"
-      },
-      {
-        "deal_id": "1498",
-        "title": "Kammaland Primary School",
-        "account_id": "9654",
-        "account_name": "Kammaland Primary School",
-        "value_zar": 8050,
-        "is_test": false,
-        "renewal_date": "2026-10-12",
-        "access_end_date": "2026-12-31",
-        "next_cycle_deal": "1918",
-        "invoice_no": "INV-0339",
         "invoice_due_date": "2026-11-11",
         "invoice_status": "Invoiced",
         "renewed_on": "2026-10-12"
@@ -433,9 +418,19 @@
       "status": "Lost",
       "note": "All currencies; B2C and test deals excluded."
     },
-    "count": 17,
-    "total_value_zar": 199520,
+    "count": 18,
+    "total_value_zar": 207570,
     "schools": [
+      {
+        "deal_id": "1498",
+        "title": "Kammaland Primary School",
+        "account_name": "Kammaland Primary School",
+        "value": 8050,
+        "currency": "ZAR",
+        "lost_on": "2026-11-27",
+        "lost_reason": null,
+        "access_end_date": "2026-12-31"
+      },
       {
         "deal_id": "1584",
         "title": "Royal Schools Sky City - Core Education Group",

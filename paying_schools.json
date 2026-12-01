@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-19T16:22:51",
-  "generated_label": "19 Nov 2026 at 16:22",
+  "generated_at": "2026-12-01T14:31:28",
+  "generated_label": "01 Dec 2026 at 14:31",
   "filter": {
     "pipeline": "6",
     "stages": [
@@ -12,7 +12,7 @@
     "currency": "zar",
     "exclude": "B2C accounts (deal title or account name contains 'B2C'); automation test deals (title starts with 'ZZZ')"
   },
-  "count": 34,
+  "count": 33,
   "schools": [
     {
       "deal_id": "1586",
@@ -175,15 +175,6 @@
       "value_zar": 8050,
       "account_id": "9936",
       "account_name": "Hazyview Private Primary School"
-    },
-    {
-      "deal_id": "1498",
-      "title": "Kammaland Primary School",
-      "stage": "Renewed",
-      "stage_id": "70",
-      "value_zar": 8050,
-      "account_id": "9654",
-      "account_name": "Kammaland Primary School"
     },
     {
       "deal_id": "1944",
