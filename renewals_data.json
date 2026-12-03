@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T14:31:28",
-  "generated_label": "01 Dec 2026 at 14:31",
+  "generated_at": "2026-12-03T15:24:29",
+  "generated_label": "03 Dec 2026 at 15:24",
   "filter": {
     "pipeline": "6",
     "stage": "70 (Renewed) only, invoice Paid or Sponsored",
@@ -139,9 +139,9 @@
     "total_value_zar": 357280,
     "confirmed_count": 8,
     "confirmed_value_zar": 80200,
-    "due_count": 17,
-    "churned_count": 13,
-    "churned_value_zar": 121100,
+    "due_count": 16,
+    "churned_count": 14,
+    "churned_value_zar": 133100,
     "renewal_rate_pct": 21.1,
     "renewal_rate_value_pct": 22.4
   },
@@ -152,24 +152,9 @@
       "currency": "zar",
       "note": "Renewal not yet confirmed (cycle approaching, or invoiced but unpaid) -- these schools are still active paying customers."
     },
-    "count": 17,
-    "total_value_zar": 155980,
+    "count": 16,
+    "total_value_zar": 143980,
     "schools": [
-      {
-        "deal_id": "1586",
-        "title": "Acudeo College Kirkney - Core Education Group",
-        "account_id": "10329",
-        "account_name": "Acudeo College Kirkney",
-        "value_zar": 12000,
-        "is_test": false,
-        "renewal_date": "2026-10-12",
-        "access_end_date": "2026-12-31",
-        "next_cycle_deal": "1898",
-        "invoice_no": "INV-0354",
-        "invoice_due_date": "2026-11-11",
-        "invoice_status": "Invoiced",
-        "renewed_on": "2026-10-12"
-      },
       {
         "deal_id": "1588",
         "title": "Acudeo Thornview - Core Education Group",
@@ -418,9 +403,19 @@
       "status": "Lost",
       "note": "All currencies; B2C and test deals excluded."
     },
-    "count": 18,
-    "total_value_zar": 207570,
+    "count": 19,
+    "total_value_zar": 219570,
     "schools": [
+      {
+        "deal_id": "1586",
+        "title": "Acudeo College Kirkney - Core Education Group",
+        "account_name": "Acudeo College Kirkney",
+        "value": 12000,
+        "currency": "ZAR",
+        "lost_on": "2026-12-03",
+        "lost_reason": null,
+        "access_end_date": "2026-12-31"
+      },
       {
         "deal_id": "1498",
         "title": "Kammaland Primary School",
@@ -522,16 +517,6 @@
         "access_end_date": "2026-12-31"
       },
       {
-        "deal_id": "1595",
-        "title": "Herzlia Highlands Primary School - 2026",
-        "account_name": "HERZLIA HIGHLANDS PRIMARY SCHOOL",
-        "value": 8050,
-        "currency": "ZAR",
-        "lost_on": "2026-10-14",
-        "lost_reason": null,
-        "access_end_date": "2026-12-31"
-      },
-      {
         "deal_id": "1562",
         "title": "Raff Home School - 2026",
         "account_name": "Raff Home School",
@@ -545,6 +530,16 @@
         "deal_id": "1626",
         "title": "ST CATHERINE'S DOMINICAN CONVENT- SA",
         "account_name": "ST CATHERINE'S DOMINICAN CONVENT- SA",
+        "value": 8050,
+        "currency": "ZAR",
+        "lost_on": "2026-10-14",
+        "lost_reason": null,
+        "access_end_date": "2026-12-31"
+      },
+      {
+        "deal_id": "1595",
+        "title": "Herzlia Highlands Primary School - 2026",
+        "account_name": "HERZLIA HIGHLANDS PRIMARY SCHOOL",
         "value": 8050,
         "currency": "ZAR",
         "lost_on": "2026-10-14",

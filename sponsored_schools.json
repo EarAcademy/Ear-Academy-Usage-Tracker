@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T14:31:28",
-  "generated_label": "01 Dec 2026 at 14:31",
+  "generated_at": "2026-12-03T15:24:29",
+  "generated_label": "03 Dec 2026 at 15:24",
   "filter": {
     "pipeline": "10",
     "stages": [
@@ -11,7 +11,7 @@
     "currency": "zar",
     "exclude": "lost deals; automation test deals"
   },
-  "count": 17,
+  "count": 18,
   "schools": [
     {
       "deal_id": "1937",
@@ -120,6 +120,15 @@
       "value_zar": 12000,
       "account_id": "11765",
       "account_name": "Neuro-Matics"
+    },
+    {
+      "deal_id": "1938",
+      "title": "Pabalelo Primary School",
+      "stage": "Approved – Onboarding",
+      "stage_id": "68",
+      "value_zar": 12000,
+      "account_id": null,
+      "account_name": null
     },
     {
       "deal_id": "1951",

@@ -3,7 +3,7 @@
     "qualification": 93,
     "demo": 18,
     "negotiation": 21,
-    "customers": 33
+    "customers": 32
   },
   "monthly": {
     "jan": {
@@ -47,13 +47,13 @@
     "sent": "2076",
     "replied": "1628",
     "rate": "78.4%",
-    "new_contacts": "0"
+    "new_contacts": "1"
   },
   "arr_tiers": {
     "tier1": {
       "label": "R1\u20135k",
-      "count": 2,
-      "revenue": 8400.0
+      "count": 3,
+      "revenue": 13230.0
     },
     "tier2": {
       "label": "R5\u201310k",
@@ -83,14 +83,14 @@
       "Lack of Interest": 1
     }
   },
-  "last_updated": "01 Dec 2026 at 14:31",
+  "last_updated": "03 Dec 2026 at 15:24",
   "notes": {
     "pipeline": "ZAR-only deals in active stages (Pipelines 4, 5, 6)",
     "monthly_leads": "New ZAR contacts entered into Pipeline 4 (Sales Qualification)",
     "monthly_deals": "New ZAR deals entered into Pipeline 5 (Sales Conversion)",
     "product_demos": "Manually tracked \u2014 edit the Product Demos row in investor.html directly",
     "schools_list": "Manually maintained \u2014 edit the school pills in investor.html directly",
-    "customers": "Onboarding (1) + Activated (32) + Upcoming Renewal (0) + Renewed (25) in Pipeline 6, minus B2C/test-deal exclusions (= paying-schools roster count)",
+    "customers": "Onboarding (1) + Activated (31) + Upcoming Renewal (0) + Renewed (24) in Pipeline 6, minus B2C/test-deal exclusions (= paying-schools roster count)",
     "arr_tiers": "Won ZAR deals in Pipeline 6, bucketed by annual value (cents \u00f7 100), excludes automation test deals",
     "lost_deals": "Lost deals in Pipeline 5 (Sales Conversion) only \u2014 excludes Pipeline 4 qualification rejections"
   }

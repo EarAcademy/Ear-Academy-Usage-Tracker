@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T14:31:28",
-  "generated_label": "01 Dec 2026 at 14:31",
+  "generated_at": "2026-12-03T15:24:29",
+  "generated_label": "03 Dec 2026 at 15:24",
   "filter": {
     "pipeline": "6",
     "stages": [
@@ -12,17 +12,8 @@
     "currency": "zar",
     "exclude": "B2C accounts (deal title or account name contains 'B2C'); automation test deals (title starts with 'ZZZ')"
   },
-  "count": 33,
+  "count": 32,
   "schools": [
-    {
-      "deal_id": "1586",
-      "title": "Acudeo College Kirkney - Core Education Group",
-      "stage": "Renewed",
-      "stage_id": "70",
-      "value_zar": 12000,
-      "account_id": "10329",
-      "account_name": "Acudeo College Kirkney"
-    },
     {
       "deal_id": "1223",
       "title": "Acudeo College Protea Glen - Core Education Group",
